@@ -11,11 +11,14 @@ Currently I am learning:
 5. LUAN - For Roblox Studio
 6. MARKDOWN - For writing in MD files
 7. C++ - Fora app development
-%%
+
+<!--
+
 ## I’m looking to collaborate on...
 > Disabled
 
-%%
+-->
+
 ## I’m looking for help with...
 Anything really I am always doing something so tips and tricks are very helpful :>.
 ## Ask me about...
@@ -24,7 +27,9 @@ MY STORIES!!!!! I love them so much I really could talk about them for hours!!
 Contact me through Email or Discord:
 - Email: Go to [murphyfinn7094@gmail.com](mailto:murphyfinn7094+website@gmail.com).
 - Discord: DM [email_guy_finn](https://discord.com/users/1509453231778955384).
-%%
+
+<!--
+
 - [x] 🔭 I’m currently working on ...
 - [x] 🌱 I’m currently learning ...
 - [ ] 👯 I’m looking to collaborate on ...
@@ -33,4 +38,5 @@ Contact me through Email or Discord:
 - [x] 📫 How to reach me: ...
 - [x] 😄 Pronouns: ...
 - [ ] ⚡ Fun fact: ...
-%%
+
+-->
